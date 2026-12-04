@@ -26,9 +26,10 @@ curl -sL -o f.bin "<url>" && shasum -a 256 f.bin
 
 ## Statistics
 
-Last mirrored: 2026-12-04 14:30 UTC.
+Last mirrored: 2026-12-04 15:30 UTC.
 
 | Source | Licence | Files | Size |
 |---|---|---:|---:|
+| [esa-worldcover](metadata/esa-worldcover.jsonl) | cc-by-4.0 | 5 | 143.2 MiB |
 | [hdx-cod-ps-lka](metadata/hdx-cod-ps-lka.jsonl) | cc-by-igo-3.0 | 3 | 18.9 KiB |
-| **Total** | | **3** | **18.9 KiB** |
+| **Total** | | **8** | **143.2 MiB** |

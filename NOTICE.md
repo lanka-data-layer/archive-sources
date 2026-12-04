@@ -4,6 +4,14 @@ These files are copies of data published by third parties, redistributed **uncha
 
 A publisher who wants a file removed can write to the maintainers (see the Lanka Data Layer repository); it is deleted from the release and its metadata line removed.
 
+## esa-worldcover
+
+- **Publisher:** European Space Agency (WorldCover consortium)
+- **Dataset:** ESA WorldCover 10 m 2020/2021
+- **Homepage:** https://esa-worldcover.org/en/data-access
+- **Licence:** `cc-by-4.0` (https://creativecommons.org/licenses/by/4.0/)
+- **Attribution:** ESA WorldCover project / Contains modified Copernicus Sentinel data
+
 ## hdx-cod-ps-lka
 
 - **Publisher:** UN OCHA (data from the Department of Census and Statistics, Sri Lanka)
