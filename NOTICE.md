@@ -109,3 +109,11 @@ A publisher who wants a file removed can write to the maintainers (see the Lanka
 - **Homepage:** https://www.worldbank.org/en/country/srilanka/publication/sri-lanka-development-update
 - **Licence:** `cc-by-igo-3.0` (https://creativecommons.org/licenses/by/3.0/igo/)
 - **Attribution:** World Bank, Sri Lanka Development Update
+
+## worldbank-wdi
+
+- **Publisher:** World Bank
+- **Dataset:** World Development Indicators API
+- **Homepage:** https://data.worldbank.org/country/sri-lanka
+- **Licence:** `cc-by-4.0` (https://creativecommons.org/licenses/by/4.0/)
+- **Attribution:** World Bank, World Development Indicators
