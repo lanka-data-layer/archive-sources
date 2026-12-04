@@ -28,6 +28,14 @@ A publisher who wants a file removed can write to the maintainers (see the Lanka
 - **Licence:** `cc-by-4.0` (https://creativecommons.org/licenses/by/4.0/)
 - **Attribution:** GeoNames
 
+## hdx-cod-ab-lka
+
+- **Publisher:** UN OCHA (data from Survey Department of Sri Lanka)
+- **Dataset:** Sri Lanka Subnational Administrative Boundaries (COD-AB)
+- **Homepage:** https://data.humdata.org/dataset/cod-ab-lka
+- **Licence:** `cc-by-igo-3.0` (https://creativecommons.org/licenses/by/3.0/igo/)
+- **Attribution:** OCHA, Survey Department of Sri Lanka
+
 ## hdx-cod-ps-lka
 
 - **Publisher:** UN OCHA (data from the Department of Census and Statistics, Sri Lanka)
