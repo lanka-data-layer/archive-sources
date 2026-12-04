@@ -39,4 +39,5 @@ Last mirrored: 2026-12-04 15:34 UTC.
 | [jrc-flood-hazard](metadata/jrc-flood-hazard.jsonl) | cc-by-4.0 | 12 | 20.0 MiB |
 | [nuuuwan-lk-metro](metadata/nuuuwan-lk-metro.jsonl) | mit | 2 | 17.0 KiB |
 | [osm-geofabrik](metadata/osm-geofabrik.jsonl) | odbl-1.0 | 3 | 414.0 MiB |
-| **Total** | | **37** | **782.0 MiB** |
+| [ourairports](metadata/ourairports.jsonl) | public-domain | 2 | 24.3 MiB |
+| **Total** | | **39** | **806.4 MiB** |

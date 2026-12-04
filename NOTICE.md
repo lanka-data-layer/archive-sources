@@ -76,3 +76,11 @@ A publisher who wants a file removed can write to the maintainers (see the Lanka
 - **Licence:** `odbl-1.0` (https://opendatacommons.org/licenses/odbl/1-0/)
 - **Attribution:** (c) OpenStreetMap contributors
 - **Terms:** attribution and share-alike apply to the database; keep this notice with any copy.
+
+## ourairports
+
+- **Publisher:** OurAirports
+- **Dataset:** OurAirports open data
+- **Homepage:** https://ourairports.com/data/
+- **Licence:** `public-domain`
+- **Attribution:** OurAirports
