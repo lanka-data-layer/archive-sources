@@ -51,3 +51,11 @@ A publisher who wants a file removed can write to the maintainers (see the Lanka
 - **Homepage:** https://ilostat.ilo.org/
 - **Licence:** `cc-by-4.0` (https://creativecommons.org/licenses/by/4.0/)
 - **Attribution:** ILO, ILOSTAT
+
+## jrc-flood-hazard
+
+- **Publisher:** European Commission Joint Research Centre
+- **Dataset:** Global river flood hazard maps
+- **Homepage:** https://data.jrc.ec.europa.eu/collection/id-0054
+- **Licence:** `cc-by-4.0` (https://creativecommons.org/licenses/by/4.0/)
+- **Attribution:** European Commission JRC, Global flood hazard maps
