@@ -37,4 +37,5 @@ Last mirrored: 2026-12-04 15:32 UTC.
 | [hdx-cod-ps-lka](metadata/hdx-cod-ps-lka.jsonl) | cc-by-igo-3.0 | 3 | 18.9 KiB |
 | [ilostat](metadata/ilostat.jsonl) | cc-by-4.0 | 3 | 1021.9 KiB |
 | [jrc-flood-hazard](metadata/jrc-flood-hazard.jsonl) | cc-by-4.0 | 12 | 20.0 MiB |
-| **Total** | | **32** | **368.0 MiB** |
+| [nuuuwan-lk-metro](metadata/nuuuwan-lk-metro.jsonl) | mit | 2 | 17.0 KiB |
+| **Total** | | **34** | **368.0 MiB** |

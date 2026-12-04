@@ -59,3 +59,11 @@ A publisher who wants a file removed can write to the maintainers (see the Lanka
 - **Homepage:** https://data.jrc.ec.europa.eu/collection/id-0054
 - **Licence:** `cc-by-4.0` (https://creativecommons.org/licenses/by/4.0/)
 - **Attribution:** European Commission JRC, Global flood hazard maps
+
+## nuuuwan-lk-metro
+
+- **Publisher:** Nuwan Senaratna (nuuuwan)
+- **Dataset:** lk_metro: proposed Colombo metro network
+- **Homepage:** https://github.com/nuuuwan/lk_metro
+- **Licence:** `mit` (https://opensource.org/licenses/MIT)
+- **Attribution:** nuuuwan/lk_metro
