@@ -26,7 +26,7 @@ curl -sL -o f.bin "<url>" && shasum -a 256 f.bin
 
 ## Statistics
 
-Last mirrored: 2026-12-04 15:34 UTC.
+Last mirrored: 2026-12-04 15:35 UTC.
 
 | Source | Licence | Files | Size |
 |---|---|---:|---:|
@@ -40,4 +40,5 @@ Last mirrored: 2026-12-04 15:34 UTC.
 | [nuuuwan-lk-metro](metadata/nuuuwan-lk-metro.jsonl) | mit | 2 | 17.0 KiB |
 | [osm-geofabrik](metadata/osm-geofabrik.jsonl) | odbl-1.0 | 3 | 414.0 MiB |
 | [ourairports](metadata/ourairports.jsonl) | public-domain | 2 | 24.3 MiB |
-| **Total** | | **39** | **806.4 MiB** |
+| [overture-maps](metadata/overture-maps.jsonl) | cdla-permissive-2.0+odbl | 1 | 80.1 MiB |
+| **Total** | | **40** | **886.4 MiB** |

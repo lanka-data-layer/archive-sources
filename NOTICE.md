@@ -84,3 +84,12 @@ A publisher who wants a file removed can write to the maintainers (see the Lanka
 - **Homepage:** https://ourairports.com/data/
 - **Licence:** `public-domain`
 - **Attribution:** OurAirports
+
+## overture-maps
+
+- **Publisher:** Overture Maps Foundation
+- **Dataset:** Overture Maps releases (places, buildings)
+- **Homepage:** https://overturemaps.org/
+- **Licence:** `cdla-permissive-2.0+odbl` (https://docs.overturemaps.org/attribution/)
+- **Attribution:** Overture Maps Foundation (places CDLA-Permissive-2.0; buildings ODbL)
+- **Terms:** attribution and share-alike apply to the database; keep this notice with any copy.
