@@ -41,4 +41,5 @@ Last mirrored: 2026-12-04 15:35 UTC.
 | [osm-geofabrik](metadata/osm-geofabrik.jsonl) | odbl-1.0 | 3 | 414.0 MiB |
 | [ourairports](metadata/ourairports.jsonl) | public-domain | 2 | 24.3 MiB |
 | [overture-maps](metadata/overture-maps.jsonl) | cdla-permissive-2.0+odbl | 1 | 80.1 MiB |
-| **Total** | | **40** | **886.4 MiB** |
+| [wfp-vam](metadata/wfp-vam.jsonl) | cc-by-igo-3.0 | 1 | 4.2 MiB |
+| **Total** | | **41** | **890.6 MiB** |

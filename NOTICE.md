@@ -93,3 +93,11 @@ A publisher who wants a file removed can write to the maintainers (see the Lanka
 - **Licence:** `cdla-permissive-2.0+odbl` (https://docs.overturemaps.org/attribution/)
 - **Attribution:** Overture Maps Foundation (places CDLA-Permissive-2.0; buildings ODbL)
 - **Terms:** attribution and share-alike apply to the database; keep this notice with any copy.
+
+## wfp-vam
+
+- **Publisher:** World Food Programme (VAM / HDX)
+- **Dataset:** WFP food prices and subnational climate indicators
+- **Homepage:** https://data.humdata.org/dataset/wfp-food-prices-for-sri-lanka
+- **Licence:** `cc-by-igo-3.0` (https://creativecommons.org/licenses/by/3.0/igo/)
+- **Attribution:** World Food Programme
