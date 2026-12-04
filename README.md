@@ -44,4 +44,5 @@ Last mirrored: 2026-12-04 15:36 UTC.
 | [wfp-vam](metadata/wfp-vam.jsonl) | cc-by-igo-3.0 | 1 | 4.2 MiB |
 | [worldbank-sldu](metadata/worldbank-sldu.jsonl) | cc-by-igo-3.0 | 2 | 7.8 MiB |
 | [worldbank-wdi](metadata/worldbank-wdi.jsonl) | cc-by-4.0 | 27 | 401.2 KiB |
-| **Total** | | **70** | **898.8 MiB** |
+| [worldclim](metadata/worldclim.jsonl) | cc-by-4.0 | 3 | 5.9 MiB |
+| **Total** | | **73** | **904.7 MiB** |

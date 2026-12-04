@@ -117,3 +117,11 @@ A publisher who wants a file removed can write to the maintainers (see the Lanka
 - **Homepage:** https://data.worldbank.org/country/sri-lanka
 - **Licence:** `cc-by-4.0` (https://creativecommons.org/licenses/by/4.0/)
 - **Attribution:** World Bank, World Development Indicators
+
+## worldclim
+
+- **Publisher:** WorldClim (Fick & Hijmans, UC Davis)
+- **Dataset:** WorldClim 2.1 historical climate normals
+- **Homepage:** https://www.worldclim.org/data/worldclim21.html
+- **Licence:** `cc-by-4.0` (https://creativecommons.org/licenses/by/4.0/)
+- **Attribution:** Fick, S.E. and R.J. Hijmans, 2017. WorldClim 2. Int. J. Climatology 37: 4302-4315
