@@ -20,6 +20,14 @@ A publisher who wants a file removed can write to the maintainers (see the Lanka
 - **Licence:** `cc-by-4.0` (https://creativecommons.org/licenses/by/4.0/)
 - **Attribution:** FAO, FAOSTAT
 
+## geonames
+
+- **Publisher:** GeoNames
+- **Dataset:** GeoNames gazetteer and postal-code dumps
+- **Homepage:** https://www.geonames.org/
+- **Licence:** `cc-by-4.0` (https://creativecommons.org/licenses/by/4.0/)
+- **Attribution:** GeoNames
+
 ## hdx-cod-ps-lka
 
 - **Publisher:** UN OCHA (data from the Department of Census and Statistics, Sri Lanka)
