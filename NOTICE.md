@@ -67,3 +67,12 @@ A publisher who wants a file removed can write to the maintainers (see the Lanka
 - **Homepage:** https://github.com/nuuuwan/lk_metro
 - **Licence:** `mit` (https://opensource.org/licenses/MIT)
 - **Attribution:** nuuuwan/lk_metro
+
+## osm-geofabrik
+
+- **Publisher:** OpenStreetMap contributors (extract by Geofabrik GmbH)
+- **Dataset:** OpenStreetMap Sri Lanka daily extract
+- **Homepage:** https://download.geofabrik.de/asia/sri-lanka.html
+- **Licence:** `odbl-1.0` (https://opendatacommons.org/licenses/odbl/1-0/)
+- **Attribution:** (c) OpenStreetMap contributors
+- **Terms:** attribution and share-alike apply to the database; keep this notice with any copy.

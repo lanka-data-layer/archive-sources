@@ -26,7 +26,7 @@ curl -sL -o f.bin "<url>" && shasum -a 256 f.bin
 
 ## Statistics
 
-Last mirrored: 2026-12-04 15:32 UTC.
+Last mirrored: 2026-12-04 15:34 UTC.
 
 | Source | Licence | Files | Size |
 |---|---|---:|---:|
@@ -38,4 +38,5 @@ Last mirrored: 2026-12-04 15:32 UTC.
 | [ilostat](metadata/ilostat.jsonl) | cc-by-4.0 | 3 | 1021.9 KiB |
 | [jrc-flood-hazard](metadata/jrc-flood-hazard.jsonl) | cc-by-4.0 | 12 | 20.0 MiB |
 | [nuuuwan-lk-metro](metadata/nuuuwan-lk-metro.jsonl) | mit | 2 | 17.0 KiB |
-| **Total** | | **34** | **368.0 MiB** |
+| [osm-geofabrik](metadata/osm-geofabrik.jsonl) | odbl-1.0 | 3 | 414.0 MiB |
+| **Total** | | **37** | **782.0 MiB** |
