@@ -12,6 +12,14 @@ A publisher who wants a file removed can write to the maintainers (see the Lanka
 - **Licence:** `cc-by-4.0` (https://creativecommons.org/licenses/by/4.0/)
 - **Attribution:** ESA WorldCover project / Contains modified Copernicus Sentinel data
 
+## faostat
+
+- **Publisher:** Food and Agriculture Organization
+- **Dataset:** FAOSTAT API
+- **Homepage:** https://www.fao.org/faostat/
+- **Licence:** `cc-by-4.0` (https://creativecommons.org/licenses/by/4.0/)
+- **Attribution:** FAO, FAOSTAT
+
 ## hdx-cod-ps-lka
 
 - **Publisher:** UN OCHA (data from the Department of Census and Statistics, Sri Lanka)
