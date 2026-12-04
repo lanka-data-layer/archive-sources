@@ -43,3 +43,11 @@ A publisher who wants a file removed can write to the maintainers (see the Lanka
 - **Homepage:** https://data.humdata.org/dataset/cod-ps-lka
 - **Licence:** `cc-by-igo-3.0` (https://creativecommons.org/licenses/by/3.0/igo/)
 - **Attribution:** OCHA, Department of Census and Statistics Sri Lanka
+
+## ilostat
+
+- **Publisher:** International Labour Organization
+- **Dataset:** ILOSTAT data API
+- **Homepage:** https://ilostat.ilo.org/
+- **Licence:** `cc-by-4.0` (https://creativecommons.org/licenses/by/4.0/)
+- **Attribution:** ILO, ILOSTAT

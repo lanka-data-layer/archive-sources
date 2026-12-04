@@ -35,4 +35,5 @@ Last mirrored: 2026-12-04 15:32 UTC.
 | [geonames](metadata/geonames.jsonl) | cc-by-4.0 | 2 | 57.3 KiB |
 | [hdx-cod-ab-lka](metadata/hdx-cod-ab-lka.jsonl) | cc-by-igo-3.0 | 5 | 169.2 MiB |
 | [hdx-cod-ps-lka](metadata/hdx-cod-ps-lka.jsonl) | cc-by-igo-3.0 | 3 | 18.9 KiB |
-| **Total** | | **17** | **347.0 MiB** |
+| [ilostat](metadata/ilostat.jsonl) | cc-by-4.0 | 3 | 1021.9 KiB |
+| **Total** | | **20** | **348.0 MiB** |
