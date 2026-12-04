@@ -45,4 +45,5 @@ Last mirrored: 2026-12-04 15:36 UTC.
 | [worldbank-sldu](metadata/worldbank-sldu.jsonl) | cc-by-igo-3.0 | 2 | 7.8 MiB |
 | [worldbank-wdi](metadata/worldbank-wdi.jsonl) | cc-by-4.0 | 27 | 401.2 KiB |
 | [worldclim](metadata/worldclim.jsonl) | cc-by-4.0 | 3 | 5.9 MiB |
-| **Total** | | **73** | **904.7 MiB** |
+| [worldpop](metadata/worldpop.jsonl) | cc-by-4.0 | 2 | 17.8 MiB |
+| **Total** | | **75** | **922.5 MiB** |

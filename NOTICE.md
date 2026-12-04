@@ -125,3 +125,11 @@ A publisher who wants a file removed can write to the maintainers (see the Lanka
 - **Homepage:** https://www.worldclim.org/data/worldclim21.html
 - **Licence:** `cc-by-4.0` (https://creativecommons.org/licenses/by/4.0/)
 - **Attribution:** Fick, S.E. and R.J. Hijmans, 2017. WorldClim 2. Int. J. Climatology 37: 4302-4315
+
+## worldpop
+
+- **Publisher:** WorldPop, University of Southampton
+- **Dataset:** WorldPop Global2 (2015-2030) population, age/sex, births, pregnancies
+- **Homepage:** https://hub.worldpop.org/
+- **Licence:** `cc-by-4.0` (https://creativecommons.org/licenses/by/4.0/)
+- **Attribution:** WorldPop (www.worldpop.org)
