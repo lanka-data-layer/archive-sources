@@ -32,7 +32,7 @@ Last mirrored: 2026-12-08 20:18 UTC.
 |---|---|---:|---:|
 | [esa-worldcover](metadata/esa-worldcover.jsonl) | cc-by-4.0 | 5 | 143.2 MiB |
 | [faostat](metadata/faostat.jsonl) | cc-by-4.0 | 3 | 36.6 MiB |
-| [geonames](metadata/geonames.jsonl) | cc-by-4.0 | 2 | 57.3 KiB |
+| [geonames](metadata/geonames.jsonl) | cc-by-4.0 | 7 | 200.4 KiB |
 | [hdx-cod-ab-lka](metadata/hdx-cod-ab-lka.jsonl) | cc-by-igo-3.0 | 5 | 169.2 MiB |
 | [hdx-cod-ps-lka](metadata/hdx-cod-ps-lka.jsonl) | cc-by-igo-3.0 | 3 | 18.9 KiB |
 | [ilostat](metadata/ilostat.jsonl) | cc-by-4.0 | 3 | 1021.9 KiB |
@@ -46,4 +46,4 @@ Last mirrored: 2026-12-08 20:18 UTC.
 | [worldbank-wdi](metadata/worldbank-wdi.jsonl) | cc-by-4.0 | 27 | 401.2 KiB |
 | [worldclim](metadata/worldclim.jsonl) | cc-by-4.0 | 3 | 5.9 MiB |
 | [worldpop](metadata/worldpop.jsonl) | cc-by-4.0 | 2 | 17.8 MiB |
-| **Total** | | **76** | **924.6 MiB** |
+| **Total** | | **81** | **924.7 MiB** |
