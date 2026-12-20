@@ -26,7 +26,7 @@ curl -sL -o f.bin "<url>" && shasum -a 256 f.bin
 
 ## Statistics
 
-Last mirrored: 2026-12-20 01:32 UTC.
+Last mirrored: 2026-12-20 01:33 UTC.
 
 | Source | Licence | Files | Size |
 |---|---|---:|---:|
@@ -43,7 +43,7 @@ Last mirrored: 2026-12-20 01:32 UTC.
 | [overture-maps](metadata/overture-maps.jsonl) | cdla-permissive-2.0+odbl | 1 | 80.1 MiB |
 | [wfp-vam](metadata/wfp-vam.jsonl) | cc-by-igo-3.0 | 1 | 4.2 MiB |
 | [worldbank-sldu](metadata/worldbank-sldu.jsonl) | cc-by-igo-3.0 | 2 | 7.8 MiB |
-| [worldbank-wdi](metadata/worldbank-wdi.jsonl) | cc-by-4.0 | 27 | 401.2 KiB |
+| [worldbank-wdi](metadata/worldbank-wdi.jsonl) | cc-by-4.0 | 54 | 802.4 KiB |
 | [worldclim](metadata/worldclim.jsonl) | cc-by-4.0 | 3 | 5.9 MiB |
 | [worldpop](metadata/worldpop.jsonl) | cc-by-4.0 | 2 | 17.8 MiB |
-| **Total** | | **127** | **3.3 GiB** |
+| **Total** | | **154** | **3.3 GiB** |
