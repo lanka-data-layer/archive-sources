@@ -26,7 +26,7 @@ curl -sL -o f.bin "<url>" && shasum -a 256 f.bin
 
 ## Statistics
 
-Last mirrored: 2026-12-22 01:31 UTC.
+Last mirrored: 2026-12-22 01:32 UTC.
 
 | Source | Licence | Files | Size |
 |---|---|---:|---:|
@@ -38,7 +38,7 @@ Last mirrored: 2026-12-22 01:31 UTC.
 | [ilostat](metadata/ilostat.jsonl) | cc-by-4.0 | 6 | 2.0 MiB |
 | [jrc-flood-hazard](metadata/jrc-flood-hazard.jsonl) | cc-by-4.0 | 12 | 20.0 MiB |
 | [nuuuwan-lk-metro](metadata/nuuuwan-lk-metro.jsonl) | mit | 2 | 17.0 KiB |
-| [osm-geofabrik](metadata/osm-geofabrik.jsonl) | odbl-1.0 | 20 | 2.7 GiB |
+| [osm-geofabrik](metadata/osm-geofabrik.jsonl) | odbl-1.0 | 21 | 2.8 GiB |
 | [ourairports](metadata/ourairports.jsonl) | public-domain | 19 | 231.6 MiB |
 | [overture-maps](metadata/overture-maps.jsonl) | cdla-permissive-2.0+odbl | 1 | 80.1 MiB |
 | [wfp-vam](metadata/wfp-vam.jsonl) | cc-by-igo-3.0 | 1 | 4.2 MiB |
@@ -46,4 +46,4 @@ Last mirrored: 2026-12-22 01:31 UTC.
 | [worldbank-wdi](metadata/worldbank-wdi.jsonl) | cc-by-4.0 | 54 | 802.4 KiB |
 | [worldclim](metadata/worldclim.jsonl) | cc-by-4.0 | 3 | 5.9 MiB |
 | [worldpop](metadata/worldpop.jsonl) | cc-by-4.0 | 2 | 17.8 MiB |
-| **Total** | | **158** | **3.4 GiB** |
+| **Total** | | **159** | **3.5 GiB** |
