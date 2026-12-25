@@ -39,11 +39,11 @@ Last mirrored: 2026-12-25 01:32 UTC.
 | [jrc-flood-hazard](metadata/jrc-flood-hazard.jsonl) | cc-by-4.0 | 12 | 20.0 MiB |
 | [nuuuwan-lk-metro](metadata/nuuuwan-lk-metro.jsonl) | mit | 2 | 17.0 KiB |
 | [osm-geofabrik](metadata/osm-geofabrik.jsonl) | odbl-1.0 | 24 | 3.2 GiB |
-| [ourairports](metadata/ourairports.jsonl) | public-domain | 22 | 268.2 MiB |
+| [ourairports](metadata/ourairports.jsonl) | public-domain | 23 | 280.4 MiB |
 | [overture-maps](metadata/overture-maps.jsonl) | cdla-permissive-2.0+odbl | 1 | 80.1 MiB |
 | [wfp-vam](metadata/wfp-vam.jsonl) | cc-by-igo-3.0 | 1 | 4.2 MiB |
 | [worldbank-sldu](metadata/worldbank-sldu.jsonl) | cc-by-igo-3.0 | 2 | 7.8 MiB |
 | [worldbank-wdi](metadata/worldbank-wdi.jsonl) | cc-by-4.0 | 54 | 802.4 KiB |
 | [worldclim](metadata/worldclim.jsonl) | cc-by-4.0 | 3 | 5.9 MiB |
 | [worldpop](metadata/worldpop.jsonl) | cc-by-4.0 | 2 | 17.8 MiB |
-| **Total** | | **168** | **4.0 GiB** |
+| **Total** | | **169** | **4.0 GiB** |
