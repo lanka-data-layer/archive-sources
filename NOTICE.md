@@ -15,7 +15,7 @@ A publisher who wants a file removed can write to the maintainers (see the Lanka
 ## faostat
 
 - **Publisher:** Food and Agriculture Organization
-- **Dataset:** FAOSTAT API
+- **Dataset:** FAOSTAT: crops, livestock and food security
 - **Homepage:** https://www.fao.org/faostat/
 - **Licence:** `cc-by-4.0` (https://creativecommons.org/licenses/by/4.0/)
 - **Attribution:** FAO, FAOSTAT
