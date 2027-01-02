@@ -26,13 +26,13 @@ curl -sL -o f.bin "<url>" && shasum -a 256 f.bin
 
 ## Statistics
 
-Last mirrored: 2027-01-02 01:33 UTC.
+Last mirrored: 2027-01-02 10:02 UTC.
 
 | Source | Licence | Files | Size |
 |---|---|---:|---:|
 | [esa-worldcover](metadata/esa-worldcover.jsonl) | cc-by-4.0 | 5 | 143.2 MiB |
 | [faostat](metadata/faostat.jsonl) | cc-by-4.0 | 4 | 69.5 MiB |
-| [geonames](metadata/geonames.jsonl) | cc-by-4.0 | 31 | 887.5 KiB |
+| [geonames](metadata/geonames.jsonl) | cc-by-4.0 | 32 | 916.2 KiB |
 | [hdx-cod-ab-lka](metadata/hdx-cod-ab-lka.jsonl) | cc-by-igo-3.0 | 5 | 169.2 MiB |
 | [hdx-cod-ps-lka](metadata/hdx-cod-ps-lka.jsonl) | cc-by-igo-3.0 | 3 | 18.9 KiB |
 | [ilostat](metadata/ilostat.jsonl) | cc-by-4.0 | 9 | 2.5 MiB |
@@ -46,4 +46,4 @@ Last mirrored: 2027-01-02 01:33 UTC.
 | [worldbank-wdi](metadata/worldbank-wdi.jsonl) | cc-by-4.0 | 54 | 802.4 KiB |
 | [worldclim](metadata/worldclim.jsonl) | cc-by-4.0 | 3 | 5.9 MiB |
 | [worldpop](metadata/worldpop.jsonl) | cc-by-4.0 | 2 | 17.8 MiB |
-| **Total** | | **198** | **5.2 GiB** |
+| **Total** | | **199** | **5.2 GiB** |
